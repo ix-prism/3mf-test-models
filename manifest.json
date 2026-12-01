@@ -1,0 +1,221 @@
+{
+ "schema": 1,
+ "categories": {
+  "M1": {
+   "description": "小文件（<5MB，<10 万面）",
+   "path": "real/GC042.3mf",
+   "sha256": "ed655943bcce2a5af4b446fd8e7bebdb75f0f559d03c57fd491c8f50d474996d"
+  },
+  "M2": {
+   "description": "中等文件（5–50MB，10–50 万面）",
+   "path": "real/GC078.3mf",
+   "sha256": "641d06a0a497dd69a1e454798d787d66475d485fe316999347b67fa2fefcc37c"
+  },
+  "M3": {
+   "description": "大文件（>100MB 或 100–300 万面）",
+   "path": "real/GC051.3mf",
+   "sha256": "d13bd33dc4def8a1e2065337d119fa3b9167061a9c3cde9c027c6a4995b9ef61"
+  },
+  "M4": {
+   "description": "超高面数（300 万–1000 万面）",
+   "path": "real/GC002.3mf",
+   "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756"
+  },
+  "M5": {
+   "description": "复杂几何（薄壁 / 晶格 / 悬垂）",
+   "path": "generated/M5_complex.stl",
+   "sha256": "152bacdd8f42e9f309bee8bb974a5fd1fea8e90c265dabc16ccf95c5d75805a9"
+  },
+  "M6": {
+   "description": "多盘工程（单个 3MF 多盘）",
+   "path": "real/GC071.3mf",
+   "sha256": "2785418e6f5c48eb004d7e3274d126ee4ab6e4e9472d7e2e5f96b45327877a58"
+  },
+  "M7": {
+   "description": "满盘工程（单盘 30+ 件）",
+   "path": "real/GC067.3mf",
+   "sha256": "c9d3047057e2feeebe3e0b09f4eba377d3cb879648243b19511a6787945acb46"
+  },
+  "M8": {
+   "description": "STEP 源文件（B-rep 装配）",
+   "path": "generated/M8_assembly.step",
+   "sha256": "2a32361136d5de3710e6362a95c08f2d8e2ce206ca53543977e048ca5007b4c3"
+  },
+  "MB": {
+   "description": "第三方机型工程迁移（Bambu → Snapmaker U1）",
+   "path": "real/GC004.3mf",
+   "sha256": "44a99f895a030c4b51e904648ee6de70e7c101a8d3af700414952d0df25d7996"
+  },
+  "M1_gen": {
+   "description": "程序化小文件（对照）",
+   "path": "generated/M1_small.stl",
+   "sha256": "8dfb732fd43fdc3547aa776f722c313c9a4325a95dd982da4364056a9898f6b5"
+  },
+  "M2_gen": {
+   "description": "程序化中等文件（对照）",
+   "path": "generated/M2_medium.stl",
+   "sha256": "3f8c5b2b231f1f29115d6ac0cda6fed29ba0805dd5335d32a9702e99f215af4f"
+  },
+  "M3_gen": {
+   "description": "程序化大文件 100 万面（对照）",
+   "path": "generated/M3_big.3mf",
+   "sha256": "74430065bff0d3252ad99de16f6bd96325d6348d97e262feb7616ac5f0c0ec36"
+  },
+  "M7_gen": {
+   "description": "程序化满盘 49 件（对照）",
+   "path": "generated/M7_fullplate.3mf",
+   "sha256": "b3fdf29002eea4b7ea55988b3033eec6ef05fcd76e96d38ceeca187ea274d68b"
+  }
+ },
+ "files": [
+  {
+   "path": "real/GC002.3mf",
+   "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756",
+   "size_bytes": 124501266,
+   "lfs": true,
+   "source": "real",
+   "case_id": "GC002",
+   "original_name": "06：小鸡（正黄+宁美棕色+白+星空蓝）.3mf",
+   "triangles": 8074780,
+   "objects": 70,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/GC004.3mf",
+   "sha256": "44a99f895a030c4b51e904648ee6de70e7c101a8d3af700414952d0df25d7996",
+   "size_bytes": 27013356,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC004",
+   "original_name": "10_Harry+Potters+Eule_Bambu-P1S.3mf",
+   "triangles": 2154360,
+   "objects": 2,
+   "plates": 1,
+   "printer": "Bambu Lab P1S"
+  },
+  {
+   "path": "real/GC042.3mf",
+   "sha256": "ed655943bcce2a5af4b446fd8e7bebdb75f0f559d03c57fd491c8f50d474996d",
+   "size_bytes": 1574199,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC042",
+   "original_name": "Orange Monster Treat Bowl_Snap_V2.3mf",
+   "triangles": 96262,
+   "objects": 2,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/GC051.3mf",
+   "sha256": "d13bd33dc4def8a1e2065337d119fa3b9167061a9c3cde9c027c6a4995b9ef61",
+   "size_bytes": 37178809,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC051",
+   "original_name": "Snapmaker_Skull+Goth+for+Pencils_.3mf",
+   "triangles": 2439630,
+   "objects": 3,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/GC067.3mf",
+   "sha256": "c9d3047057e2feeebe3e0b09f4eba377d3cb879648243b19511a6787945acb46",
+   "size_bytes": 17065181,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC067",
+   "original_name": "工艺测试-多色一锅.3mf",
+   "triangles": 1156018,
+   "objects": 34,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/GC071.3mf",
+   "sha256": "2785418e6f5c48eb004d7e3274d126ee4ab6e4e9472d7e2e5f96b45327877a58",
+   "size_bytes": 14917459,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC071",
+   "original_name": "托雷特.3mf",
+   "triangles": 1094144,
+   "objects": 367,
+   "plates": 19,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/GC078.3mf",
+   "sha256": "641d06a0a497dd69a1e454798d787d66475d485fe316999347b67fa2fefcc37c",
+   "size_bytes": 5514375,
+   "lfs": false,
+   "source": "real",
+   "case_id": "GC078",
+   "original_name": "标准版U1.3mf",
+   "triangles": 314976,
+   "objects": 8,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "generated/M1_small.stl",
+   "sha256": "8dfb732fd43fdc3547aa776f722c313c9a4325a95dd982da4364056a9898f6b5",
+   "size_bytes": 3276884,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_samples.py --only M1",
+   "faces": 65536
+  },
+  {
+   "path": "generated/M2_medium.stl",
+   "sha256": "3f8c5b2b231f1f29115d6ac0cda6fed29ba0805dd5335d32a9702e99f215af4f",
+   "size_bytes": 24500084,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_samples.py --only M2",
+   "faces": 490000
+  },
+  {
+   "path": "generated/M3_big.3mf",
+   "sha256": "74430065bff0d3252ad99de16f6bd96325d6348d97e262feb7616ac5f0c0ec36",
+   "size_bytes": 7061764,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_samples.py --only M3",
+   "faces": 1000000
+  },
+  {
+   "path": "generated/M5_complex.stl",
+   "sha256": "152bacdd8f42e9f309bee8bb974a5fd1fea8e90c265dabc16ccf95c5d75805a9",
+   "size_bytes": 32484,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_samples.py --only M5",
+   "faces": 648
+  },
+  {
+   "path": "generated/M7_fullplate.3mf",
+   "sha256": "b3fdf29002eea4b7ea55988b3033eec6ef05fcd76e96d38ceeca187ea274d68b",
+   "size_bytes": 722183,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_samples.py --only M7",
+   "faces": 100352
+  },
+  {
+   "path": "generated/M8_assembly.step",
+   "sha256": "2a32361136d5de3710e6362a95c08f2d8e2ce206ca53543977e048ca5007b4c3",
+   "size_bytes": 208935,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_step_m8.py（gmsh / OpenCASCADE）",
+   "solids": 11,
+   "tessellation_deviation": {
+    "linear_mm": 0.003,
+    "angle_rad": 0.5
+   }
+  }
+ ]
+}

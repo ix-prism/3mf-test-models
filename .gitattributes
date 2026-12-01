@@ -1,0 +1,9 @@
+# 模型文件一律按二进制处理：禁止换行符转换（否则 STEP/ASCII STL 检出后 sha256 变化）
+*.3mf  -text
+*.stl  -text
+*.step -text
+*.stp  -text
+*.obj  -text
+*.gcode -text
+# 单文件 >50MB 走 Git LFS（按路径登记）
+real/GC002.3mf filter=lfs diff=lfs merge=lfs -text
