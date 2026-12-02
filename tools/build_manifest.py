@@ -27,7 +27,14 @@ CATEGORIES = {
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
     "M3_gen": ("程序化大文件 100 万面（对照）", "generated/M3_big.3mf"),
     "M7_gen": ("程序化满盘 49 件（对照）", "generated/M7_fullplate.3mf"),
+    # Orca「添加基本体」同款几何（U1：side = 0.1 × 270 = 27mm），最简单模型的加载 / 切片 / 导出基线
+    "P_cube": ("Orca 基本体：方块 27mm", "generated/primitives/cube_27mm.stl"),
+    "P_cylinder": ("Orca 基本体：圆柱 r13.5 h27", "generated/primitives/cylinder_27mm.stl"),
+    "P_sphere": ("Orca 基本体：球体 r13.5", "generated/primitives/sphere_27mm.stl"),
+    "P_torus": ("Orca 基本体：圆环 R13.5 r3.375", "generated/primitives/torus_27mm.stl"),
 }
+
+_PRIM = "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）"
 
 GENERATED = {
     "generated/M1_small.stl": {"generator": "orca-performance-test scripts/gen_samples.py --only M1", "faces": 65536},
@@ -38,6 +45,13 @@ GENERATED = {
     "generated/M8_assembly.step": {"generator": "orca-performance-test scripts/gen_step_m8.py（gmsh / OpenCASCADE）",
                                    "solids": 11,
                                    "tessellation_deviation": {"linear_mm": 0.003, "angle_rad": 0.5}},
+    "generated/primitives/cube_27mm.stl": {"generator": _PRIM, "faces": 12, "orca_call": "its_make_cube(27, 27, 27)"},
+    "generated/primitives/cylinder_27mm.stl": {"generator": _PRIM, "faces": 720,
+                                               "orca_call": "its_make_cylinder(13.5, 27)  # fa=2π/180"},
+    "generated/primitives/sphere_27mm.stl": {"generator": _PRIM, "faces": 32040,
+                                             "orca_call": "its_make_sphere(13.5, π/90)"},
+    "generated/primitives/torus_27mm.stl": {"generator": _PRIM, "faces": 28800,
+                                            "orca_call": "its_make_torus(13.5, 3.375, π/60)"},
 }
 
 
@@ -54,10 +68,10 @@ def main() -> int:
                if c.get("path")}
     files = {}
     for sub in ("real", "generated"):
-        for p in sorted((ROOT / sub).iterdir()):
+        for p in sorted((ROOT / sub).rglob("*")):
             if not p.is_file():
                 continue
-            rel = f"{sub}/{p.name}"
+            rel = p.relative_to(ROOT).as_posix()
             size = p.stat().st_size
             entry = {"path": rel, "sha256": sha256(p), "size_bytes": size, "lfs": size > LFS_THRESHOLD_MB * 1048576}
             if rel in catalog:

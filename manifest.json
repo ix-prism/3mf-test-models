@@ -65,6 +65,26 @@
    "description": "程序化满盘 49 件（对照）",
    "path": "generated/M7_fullplate.3mf",
    "sha256": "b3fdf29002eea4b7ea55988b3033eec6ef05fcd76e96d38ceeca187ea274d68b"
+  },
+  "P_cube": {
+   "description": "Orca 基本体：方块 27mm",
+   "path": "generated/primitives/cube_27mm.stl",
+   "sha256": "fcf8a04945e55ce79d0e583351a4b3dd449d5db35052b02cf33bcbb73d271afc"
+  },
+  "P_cylinder": {
+   "description": "Orca 基本体：圆柱 r13.5 h27",
+   "path": "generated/primitives/cylinder_27mm.stl",
+   "sha256": "842b5f2c2effa834d391ced6cd7284e8975ce3033036018f8b3f6afbafb43f4f"
+  },
+  "P_sphere": {
+   "description": "Orca 基本体：球体 r13.5",
+   "path": "generated/primitives/sphere_27mm.stl",
+   "sha256": "971e7b0867b962b5002801aceadb98765b70804e947cbc68264fa2c81ce644d0"
+  },
+  "P_torus": {
+   "description": "Orca 基本体：圆环 R13.5 r3.375",
+   "path": "generated/primitives/torus_27mm.stl",
+   "sha256": "431a3316f522ae178a4a8210d15f284c7203e1688f51f222a7a6b5c6989cfff9"
   }
  },
  "files": [
@@ -216,6 +236,46 @@
     "linear_mm": 0.003,
     "angle_rad": 0.5
    }
+  },
+  {
+   "path": "generated/primitives/cube_27mm.stl",
+   "sha256": "fcf8a04945e55ce79d0e583351a4b3dd449d5db35052b02cf33bcbb73d271afc",
+   "size_bytes": 684,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）",
+   "faces": 12,
+   "orca_call": "its_make_cube(27, 27, 27)"
+  },
+  {
+   "path": "generated/primitives/cylinder_27mm.stl",
+   "sha256": "842b5f2c2effa834d391ced6cd7284e8975ce3033036018f8b3f6afbafb43f4f",
+   "size_bytes": 36084,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）",
+   "faces": 720,
+   "orca_call": "its_make_cylinder(13.5, 27)  # fa=2π/180"
+  },
+  {
+   "path": "generated/primitives/sphere_27mm.stl",
+   "sha256": "971e7b0867b962b5002801aceadb98765b70804e947cbc68264fa2c81ce644d0",
+   "size_bytes": 1602084,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）",
+   "faces": 32040,
+   "orca_call": "its_make_sphere(13.5, π/90)"
+  },
+  {
+   "path": "generated/primitives/torus_27mm.stl",
+   "sha256": "431a3316f522ae178a4a8210d15f284c7203e1688f51f222a7a6b5c6989cfff9",
+   "size_bytes": 1440084,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）",
+   "faces": 28800,
+   "orca_call": "its_make_torus(13.5, 3.375, π/60)"
   }
  ]
 }
