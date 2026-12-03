@@ -1,4 +1,4 @@
-"""生成 manifest.json：扫描 real/ 与 generated/，计算 sha256 / 大小，合并分类与来源元数据。
+"""生成 manifest.json：扫描 real/、generated/ 与 presets/，计算 sha256 / 大小，合并分类与来源元数据。
 
 用法：python tools/build_manifest.py        # 新增 / 替换模型后重跑，再提交 manifest.json
 只用标准库；分类映射见 CATEGORIES，真实用例元数据取 catalog/real_cases.json。
@@ -18,20 +18,23 @@ CATEGORIES = {
     "M2": ("中等文件（5–50MB，10–50 万面）", "real/GC078.3mf"),
     "M3": ("大文件（>100MB 或 100–300 万面）", "real/GC051.3mf"),
     "M4": ("超高面数（300 万–1000 万面）", "real/GC002.3mf"),
-    "M5": ("复杂几何（薄壁 / 晶格 / 悬垂）", "generated/M5_complex.stl"),
-    "M6": ("多盘工程（单个 3MF 多盘）", "real/GC071.3mf"),
+    "M5": ("复杂几何（薄壁 / 大量悬垂 / 细小孤岛）", "real/GC072.3mf"),
+    "M6": ("多盘工程（单个 3MF 多盘；主测第 1 盘，最重第 18 盘）", "real/GC071.3mf"),
     "M7": ("满盘工程（单盘 30+ 件）", "real/GC067.3mf"),
     "M8": ("STEP 源文件（B-rep 装配）", "generated/M8_assembly.step"),
     "MB": ("第三方机型工程迁移（Bambu → Snapmaker U1）", "real/GC004.3mf"),
     "M1_gen": ("程序化小文件（对照）", "generated/M1_small.stl"),
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
     "M3_gen": ("程序化大文件 100 万面（对照）", "generated/M3_big.3mf"),
+    "M5_gen": ("程序化复杂几何 648 面（对照）", "generated/M5_complex.stl"),
     "M7_gen": ("程序化满盘 49 件（对照）", "generated/M7_fullplate.3mf"),
     # Orca「添加基本体」同款几何（U1：side = 0.1 × 270 = 27mm），最简单模型的加载 / 切片 / 导出基线
     "P_cube": ("Orca 基本体：方块 27mm", "generated/primitives/cube_27mm.stl"),
     "P_cylinder": ("Orca 基本体：圆柱 r13.5 h27", "generated/primitives/cylinder_27mm.stl"),
     "P_sphere": ("Orca 基本体：球体 r13.5", "generated/primitives/sphere_27mm.stl"),
     "P_torus": ("Orca 基本体：圆环 R13.5 r3.375", "generated/primitives/torus_27mm.stl"),
+    # 统一工艺 preset（方案 4.2：哈希防参数漂移），不是模型；随被测版本重新冻结
+    "preset": ("统一工艺 0.20mm Standard @Snapmaker U1 (0.4 nozzle)，inherits 展开", "presets/process_0_20mm_standard_atsnapmaker_u1_0_4_nozzle.json"),
 }
 
 _PRIM = "orca-performance-test scripts/gen_primitives.py（复刻 OrcaSlicer its_make_* 与 create_mesh 尺寸）"
@@ -52,6 +55,10 @@ GENERATED = {
                                              "orca_call": "its_make_sphere(13.5, π/90)"},
     "generated/primitives/torus_27mm.stl": {"generator": _PRIM, "faces": 28800,
                                             "orca_call": "its_make_torus(13.5, 3.375, π/60)"},
+    "presets/process_0_20mm_standard_atsnapmaker_u1_0_4_nozzle.json": {
+        "generator": "orca-performance-test scripts/export_preset.py（inherits 链递归展开，136 键）",
+        "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
+        "profiles_version": "02.03.09.00"},
 }
 
 
@@ -67,7 +74,7 @@ def main() -> int:
     catalog = {c["path"]: c for c in json.load(open(ROOT / "catalog" / "real_cases.json", encoding="utf-8"))["cases"]
                if c.get("path")}
     files = {}
-    for sub in ("real", "generated"):
+    for sub in ("real", "generated", "presets"):
         for p in sorted((ROOT / sub).rglob("*")):
             if not p.is_file():
                 continue

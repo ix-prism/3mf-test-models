@@ -1,5 +1,5 @@
 {
- "description": "Snapmaker Orca 性能测试真实 3MF 用例全集（100 个，来源：Models.zip，2026-11-17 整理）。included=true 的已入库到 real/；其余只登记元数据，按需补入。",
+ "description": "Snapmaker Orca 性能测试真实 3MF 用例全集（100 个，来源：Models.zip，2026-11-17 整理）。100 个已全部入库到 real/（文件名 = 用例 ID；>50MB 的 5 个走 Git LFS）。",
  "triangles_note": "triangles/objects 为 3MF 内所有 .model 文件中 <triangle>/<object> 计数（含被引用的组件网格）",
  "cases": [
   {
@@ -12,8 +12,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC001.3mf"
   },
   {
    "id": "GC002",
@@ -38,8 +38,8 @@
    "plates": 3,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC003.3mf"
   },
   {
    "id": "GC004",
@@ -64,8 +64,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC005.3mf"
   },
   {
    "id": "GC006",
@@ -77,8 +77,8 @@
    "plates": 1,
    "printer": "Bambu Lab X2D",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC006.3mf"
   },
   {
    "id": "GC007",
@@ -90,8 +90,8 @@
    "plates": 3,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC007.3mf"
   },
   {
    "id": "GC008",
@@ -103,8 +103,8 @@
    "plates": 3,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC008.3mf"
   },
   {
    "id": "GC009",
@@ -116,8 +116,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC009.3mf"
   },
   {
    "id": "GC010",
@@ -129,8 +129,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC010.3mf"
   },
   {
    "id": "GC011",
@@ -142,8 +142,8 @@
    "plates": 1,
    "printer": "Bambu Lab P2S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC011.3mf"
   },
   {
    "id": "GC012",
@@ -155,8 +155,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC012.3mf"
   },
   {
    "id": "GC013",
@@ -168,8 +168,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC013.3mf"
   },
   {
    "id": "GC014",
@@ -181,8 +181,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC014.3mf"
   },
   {
    "id": "GC015",
@@ -194,8 +194,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1 mini",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC015.3mf"
   },
   {
    "id": "GC016",
@@ -207,8 +207,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC016.3mf"
   },
   {
    "id": "GC017",
@@ -220,8 +220,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC017.3mf"
   },
   {
    "id": "GC018",
@@ -233,8 +233,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC018.3mf"
   },
   {
    "id": "GC019",
@@ -246,8 +246,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC019.3mf"
   },
   {
    "id": "GC020",
@@ -259,8 +259,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC020.3mf"
   },
   {
    "id": "GC021",
@@ -272,8 +272,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC021.3mf"
   },
   {
    "id": "GC022",
@@ -285,8 +285,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC022.3mf"
   },
   {
    "id": "GC023",
@@ -298,8 +298,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1 mini",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC023.3mf"
   },
   {
    "id": "GC024",
@@ -311,8 +311,8 @@
    "plates": 4,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC024.3mf"
   },
   {
    "id": "GC025",
@@ -324,8 +324,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC025.3mf"
   },
   {
    "id": "GC026",
@@ -337,8 +337,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC026.3mf"
   },
   {
    "id": "GC027",
@@ -350,8 +350,8 @@
    "plates": 4,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC027.3mf"
   },
   {
    "id": "GC028",
@@ -363,8 +363,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC028.3mf"
   },
   {
    "id": "GC029",
@@ -376,8 +376,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC029.3mf"
   },
   {
    "id": "GC030",
@@ -389,8 +389,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC030.3mf"
   },
   {
    "id": "GC031",
@@ -402,8 +402,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC031.3mf"
   },
   {
    "id": "GC032",
@@ -415,8 +415,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC032.3mf"
   },
   {
    "id": "GC033",
@@ -428,8 +428,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC033.3mf"
   },
   {
    "id": "GC034",
@@ -441,8 +441,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC034.3mf"
   },
   {
    "id": "GC035",
@@ -454,8 +454,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC035.3mf"
   },
   {
    "id": "GC036",
@@ -467,8 +467,8 @@
    "plates": 5,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC036.3mf"
   },
   {
    "id": "GC037",
@@ -480,8 +480,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC037.3mf"
   },
   {
    "id": "GC038",
@@ -493,8 +493,8 @@
    "plates": 3,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC038.3mf"
   },
   {
    "id": "GC039",
@@ -506,8 +506,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC039.3mf"
   },
   {
    "id": "GC040",
@@ -519,8 +519,8 @@
    "plates": 5,
    "printer": "Bambu Lab H2D",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC040.3mf"
   },
   {
    "id": "GC041",
@@ -532,8 +532,8 @@
    "plates": 8,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC041.3mf"
   },
   {
    "id": "GC042",
@@ -558,8 +558,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC043.3mf"
   },
   {
    "id": "GC044",
@@ -571,8 +571,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC044.3mf"
   },
   {
    "id": "GC045",
@@ -584,8 +584,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC045.3mf"
   },
   {
    "id": "GC046",
@@ -597,8 +597,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC046.3mf"
   },
   {
    "id": "GC047",
@@ -610,8 +610,8 @@
    "plates": 2,
    "printer": "Bambu Lab H2C",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC047.3mf"
   },
   {
    "id": "GC048",
@@ -623,8 +623,8 @@
    "plates": 3,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC048.3mf"
   },
   {
    "id": "GC049",
@@ -636,8 +636,8 @@
    "plates": 6,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC049.3mf"
   },
   {
    "id": "GC050",
@@ -649,8 +649,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC050.3mf"
   },
   {
    "id": "GC051",
@@ -675,8 +675,8 @@
    "plates": 1,
    "printer": "Bambu Lab H2C",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC052.3mf"
   },
   {
    "id": "GC053",
@@ -688,8 +688,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC053.3mf"
   },
   {
    "id": "GC054",
@@ -701,8 +701,8 @@
    "plates": 6,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC054.3mf"
   },
   {
    "id": "GC055",
@@ -714,8 +714,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC055.3mf"
   },
   {
    "id": "GC056",
@@ -727,8 +727,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC056.3mf"
   },
   {
    "id": "GC057",
@@ -740,8 +740,8 @@
    "plates": 1,
    "printer": "Bambu Lab X2D",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC057.3mf"
   },
   {
    "id": "GC058",
@@ -753,8 +753,8 @@
    "plates": 4,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC058.3mf"
   },
   {
    "id": "GC059",
@@ -766,8 +766,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC059.3mf"
   },
   {
    "id": "GC060",
@@ -779,8 +779,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC060.3mf"
   },
   {
    "id": "GC061",
@@ -792,8 +792,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC061.3mf"
   },
   {
    "id": "GC062",
@@ -805,8 +805,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC062.3mf"
   },
   {
    "id": "GC063",
@@ -818,8 +818,8 @@
    "plates": 2,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC063.3mf"
   },
   {
    "id": "GC064",
@@ -831,8 +831,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC064.3mf"
   },
   {
    "id": "GC065",
@@ -844,8 +844,8 @@
    "plates": 5,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC065.3mf"
   },
   {
    "id": "GC066",
@@ -857,8 +857,8 @@
    "plates": 5,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC066.3mf"
   },
   {
    "id": "GC067",
@@ -883,8 +883,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC068.3mf"
   },
   {
    "id": "GC069",
@@ -896,8 +896,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC069.3mf"
   },
   {
    "id": "GC070",
@@ -909,8 +909,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC070.3mf"
   },
   {
    "id": "GC071",
@@ -935,8 +935,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC072.3mf"
   },
   {
    "id": "GC073",
@@ -948,8 +948,8 @@
    "plates": 18,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC073.3mf"
   },
   {
    "id": "GC074",
@@ -961,8 +961,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC074.3mf"
   },
   {
    "id": "GC075",
@@ -974,8 +974,8 @@
    "plates": 3,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC075.3mf"
   },
   {
    "id": "GC076",
@@ -987,8 +987,8 @@
    "plates": 2,
    "printer": "Snapmaker test",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC076.3mf"
   },
   {
    "id": "GC077",
@@ -1000,8 +1000,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1 mini",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC077.3mf"
   },
   {
    "id": "GC078",
@@ -1026,8 +1026,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC079.3mf"
   },
   {
    "id": "GC080",
@@ -1039,8 +1039,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC080.3mf"
   },
   {
    "id": "GC081",
@@ -1052,8 +1052,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC081.3mf"
   },
   {
    "id": "GC082",
@@ -1065,8 +1065,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC082.3mf"
   },
   {
    "id": "GC083",
@@ -1078,8 +1078,8 @@
    "plates": 1,
    "printer": "Bambu Lab P1S",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC083.3mf"
   },
   {
    "id": "GC084",
@@ -1091,8 +1091,8 @@
    "plates": 4,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC084.3mf"
   },
   {
    "id": "GC085",
@@ -1104,8 +1104,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC085.3mf"
   },
   {
    "id": "GC086",
@@ -1117,8 +1117,8 @@
    "plates": 7,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC086.3mf"
   },
   {
    "id": "GC087",
@@ -1130,8 +1130,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC087.3mf"
   },
   {
    "id": "GC088",
@@ -1143,8 +1143,8 @@
    "plates": 5,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC088.3mf"
   },
   {
    "id": "GC089",
@@ -1156,8 +1156,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC089.3mf"
   },
   {
    "id": "GC090",
@@ -1169,8 +1169,8 @@
    "plates": 1,
    "printer": "Bambu Lab H2C",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC090.3mf"
   },
   {
    "id": "GC091",
@@ -1182,8 +1182,8 @@
    "plates": 4,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC091.3mf"
   },
   {
    "id": "GC092",
@@ -1195,8 +1195,8 @@
    "plates": 1,
    "printer": "Bambu Lab A1 mini",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC092.3mf"
   },
   {
    "id": "GC093",
@@ -1208,8 +1208,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC093.3mf"
   },
   {
    "id": "GC094",
@@ -1221,8 +1221,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC094.3mf"
   },
   {
    "id": "GC095",
@@ -1234,8 +1234,8 @@
    "plates": 1,
    "printer": "Bambu Lab X1 Carbon",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC095.3mf"
   },
   {
    "id": "GC096",
@@ -1247,8 +1247,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC096.3mf"
   },
   {
    "id": "GC097",
@@ -1260,8 +1260,8 @@
    "plates": 1,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC097.3mf"
   },
   {
    "id": "GC098",
@@ -1273,8 +1273,8 @@
    "plates": 9,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC098.3mf"
   },
   {
    "id": "GC099",
@@ -1286,8 +1286,8 @@
    "plates": 1,
    "printer": "Bambu Lab X2D",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC099.3mf"
   },
   {
    "id": "GC100",
@@ -1299,8 +1299,8 @@
    "plates": 2,
    "printer": "Snapmaker U1",
    "project_3mf": true,
-   "included": false,
-   "path": null
+   "included": true,
+   "path": "real/GC100.3mf"
   }
  ]
 }
