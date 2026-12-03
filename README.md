@@ -28,6 +28,7 @@ tools/         build_manifest.py（重建 manifest）· verify.py（校验）
 | M8 STEP | `generated/M8_assembly.step` | 程序化 B-rep 装配（11 实体，gmsh / OpenCASCADE） |
 | MB 机型迁移 | `real/GC004.3mf` | Bambu Lab P1S 工程，26MB，215 万面（打开时迁移到 U1） |
 | M1/M2/M3/M5/M7_gen | `generated/*` | 程序化对照样本（几何确定、无工程配置） |
+| M9 大 G-code | `derived/M9_GC002_plate1.gcode.xz` | 正式版 v2.4.2 切 M4（GC002）第 1 盘：121.6MB、441 万运动段，xz 压缩后 17.1MB；使用时解压并校验解压后的 sha256 |
 | preset | `presets/process_0_20mm_standard_atsnapmaker_u1_0_4_nozzle.json` | 统一工艺 0.20mm Standard @Snapmaker U1，取自正式版 v2.4.2（预设包 02.03.09.00），136 键 |
 | P_cube / P_cylinder / P_sphere / P_torus | `generated/primitives/*_27mm.stl` | Orca「添加基本体」同款几何（U1 side=27mm；方块 12 面、圆柱 720 面、球 32040 面、圆环 28800 面），最简单模型的基线 |
 

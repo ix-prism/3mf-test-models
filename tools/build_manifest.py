@@ -1,4 +1,4 @@
-"""生成 manifest.json：扫描 real/、generated/ 与 presets/，计算 sha256 / 大小，合并分类与来源元数据。
+"""生成 manifest.json：扫描 real/、generated/、presets/ 与 derived/，计算 sha256 / 大小，合并分类与来源元数据。
 
 用法：python tools/build_manifest.py        # 新增 / 替换模型后重跑，再提交 manifest.json
 只用标准库；分类映射见 CATEGORIES，真实用例元数据取 catalog/real_cases.json。
@@ -22,6 +22,7 @@ CATEGORIES = {
     "M6": ("多盘工程（单个 3MF 多盘；主测第 1 盘，最重第 18 盘）", "real/GC071.3mf"),
     "M7": ("满盘工程（单盘 30+ 件）", "real/GC067.3mf"),
     "M8": ("STEP 源文件（B-rep 装配）", "generated/M8_assembly.step"),
+    "M9": ("大 G-code（>100MB；xz 压缩入库，使用时解压）", "derived/M9_GC002_plate1.gcode.xz"),
     "MB": ("第三方机型工程迁移（Bambu → Snapmaker U1）", "real/GC004.3mf"),
     "M1_gen": ("程序化小文件（对照）", "generated/M1_small.stl"),
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
@@ -59,6 +60,13 @@ GENERATED = {
         "generator": "orca-performance-test scripts/export_preset.py（inherits 链递归展开，136 键）",
         "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
         "profiles_version": "02.03.09.00"},
+    "derived/M9_GC002_plate1.gcode.xz": {
+        "generator": "orca-performance-test scripts/gen_m9_gcode.py（命令行 --slice 1，工程自带预设）",
+        "source_case": "GC002（M4），第 1 盘",
+        "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
+        "compression": "xz preset 9",
+        "unpacked_sha256": "2b4e5c87378be88752af352525dd4e799341b386435e48942a6805466a4bb725",
+        "unpacked_bytes": 127457487, "motion_segments": 4409273},
 }
 
 
@@ -74,7 +82,7 @@ def main() -> int:
     catalog = {c["path"]: c for c in json.load(open(ROOT / "catalog" / "real_cases.json", encoding="utf-8"))["cases"]
                if c.get("path")}
     files = {}
-    for sub in ("real", "generated", "presets"):
+    for sub in ("real", "generated", "presets", "derived"):
         for p in sorted((ROOT / sub).rglob("*")):
             if not p.is_file():
                 continue

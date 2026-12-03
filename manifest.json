@@ -41,6 +41,11 @@
    "path": "generated/M8_assembly.step",
    "sha256": "2a32361136d5de3710e6362a95c08f2d8e2ce206ca53543977e048ca5007b4c3"
   },
+  "M9": {
+   "description": "大 G-code（>100MB；xz 压缩入库，使用时解压）",
+   "path": "derived/M9_GC002_plate1.gcode.xz",
+   "sha256": "676f87e2ae357c749fab7364ff6b2070483297a27371715d1f369f5285e0d7fa"
+  },
   "MB": {
    "description": "第三方机型工程迁移（Bambu → Snapmaker U1）",
    "path": "real/GC004.3mf",
@@ -1505,6 +1510,20 @@
    "generator": "orca-performance-test scripts/export_preset.py（inherits 链递归展开，136 键）",
    "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
    "profiles_version": "02.03.09.00"
+  },
+  {
+   "path": "derived/M9_GC002_plate1.gcode.xz",
+   "sha256": "676f87e2ae357c749fab7364ff6b2070483297a27371715d1f369f5285e0d7fa",
+   "size_bytes": 17918000,
+   "lfs": false,
+   "source": "generated",
+   "generator": "orca-performance-test scripts/gen_m9_gcode.py（命令行 --slice 1，工程自带预设）",
+   "source_case": "GC002（M4），第 1 盘",
+   "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
+   "compression": "xz preset 9",
+   "unpacked_sha256": "2b4e5c87378be88752af352525dd4e799341b386435e48942a6805466a4bb725",
+   "unpacked_bytes": 127457487,
+   "motion_segments": 4409273
   }
  ]
 }
