@@ -5,7 +5,8 @@ Snapmaker Orca 性能测试用模型库（私有）。被 [orca-performance-test
 ## 目录
 
 ```
-real/          126 个真实 3MF 工程（约 3.8GB），文件名 = 用例 ID：GC001–GC100 为 100 例基线集，GC101–GC126 为 P3C / H3C 新机型工程；样本矩阵的代表见下表
+real/          100 个核心基线真实 3MF 工程（GC001–GC100，U1 / 常规对照集）；样本矩阵的代表见下表
+extended/      26 个扩展多色/新机型迁移 3MF 工程（GC101–GC126，Bambu P3C / H3C / P2S / P1S，多为 6–45 槽，超出 U1 4 槽能力）
 generated/     程序化生成的样本（可复现：同一生成器重跑 sha256 一致），含 M8 STEP
 presets/       统一工艺 preset（inherits 展开后的完整配置，方案 4.2 防参数漂移；随被测版本重新冻结）
 derived/       由切片产物派生、冻结后压缩入库的样本（M9 大 G-code，.gcode.xz，使用时解压）
@@ -26,16 +27,14 @@ tools/         build_manifest.py（重建 manifest）· verify.py（校验）
 | M6 多盘 | `real/GC071.3mf` | 14MB，19 盘 / 367 件，U1；主测第 1 盘（24 件），最重第 18 盘（28 件 / 约 65 万面） |
 | M7 满盘 | `real/GC067.3mf` | 16MB，单盘 34 件，U1 |
 | M8 STEP | `generated/M8_assembly.step` | 程序化 B-rep 装配（11 实体，gmsh / OpenCASCADE） |
-| MB 机型迁移 | `real/GC119.3mf` | Bambu Lab P3C 工程「英招·巡天」（Bambu Studio 2.09）：176MB，26 盘 / 111 件，1011 万面，15 种耗材（P3C 为 7 头），打开时迁移到 U1；S3 切第 1 盘（**Git LFS**） |
+| MB 机型迁移 | `extended/GC119.3mf` | Bambu Lab P3C 工程「英招·巡天」（Bambu Studio 2.09）：176MB，26 盘 / 111 件，1011 万面，15 种耗材（P3C 为 7 头），打开时迁移到 U1；S3 切第 1 盘（**Git LFS**） |
 | MB_P1S | `real/GC004.3mf` | 旧 MB：Bambu Lab P1S 工程，26MB，215 万面，保留作对照 |
 | M1/M2/M3/M5/M7_gen | `generated/*` | 程序化对照样本（几何确定、无工程配置） |
 | M9 大 G-code | `derived/M9_GC002_plate1.gcode.xz` | 正式版 v2.4.2 切 M4（GC002）第 1 盘：121.6MB、441 万运动段，xz 压缩后 17.1MB；使用时解压并校验解压后的 sha256 |
 | preset | `presets/process_0_20mm_standard_atsnapmaker_u1_0_4_nozzle.json` | 统一工艺 0.20mm Standard @Snapmaker U1，取自正式版 v2.4.2（预设包 02.03.09.00），136 键 |
 | P_cube / P_cylinder / P_sphere / P_torus | `generated/primitives/*_27mm.stl` | Orca「添加基本体」同款几何（U1 side=27mm；方块 12 面、圆柱 720 面、球 32040 面、圆环 28800 面），最简单模型的基线 |
 
-M9（>100MB 大 G-code）由正式版切 M4 单盘得到，冻结后 xz 压缩放在 `derived/`（普通 git，不占 LFS），生成器是 orca-performance-test 的 `scripts/gen_m9_gcode.py`；性能测试用到时自动解压到本地缓存并校验解压后的 sha256。真实用例全部入库到 `real/`（文件名 = 用例 ID，元数据见 `catalog/real_cases.json`）；上表是其中按样本矩阵挑出的代表。
-
-**GC101–GC126（P3C / H3C 新机型工程）**：2026-12-03 从 MakerWorld 中国站 P3C「山海经有形」活动下载的 26 个打印配置（10 个模型），Bambu Studio 2.09 保存；机型 P3C 21 / H3C 3 / P2S 1 / P1S 1。特点是耗材槽多（最多 45 个，远超 U1 的 4 头）、盘多（最多 26 盘）、面数高（最高 1230 万面，GC118），用于覆盖新机型工程迁移到 U1。同一模型的不同配置几何相同、耗材不同（如 GC120/GC121、GC122–GC124）。这 26 例不在 orca-performance-test 的 100 例基线集（`export_cases.yaml`）里，不影响已有基线的可比性。
+M9（>100MB 大 G-code）由正式版切 M4 单盘得到，冻结后 xz 压缩放在 `derived/`（普通 git，不占 LFS），生成器是 orca-performance-test 的 `scripts/gen_m9_gcode.py`；性能测试用到时自动解压到本地缓存并校验解压后的 sha256。真实用例按用途分存 `real/`（GC001–GC100 基线集）与 `extended/`（GC101–GC126 扩展多色/新机型迁移集，元数据见 `catalog/real_cases.json`）；上表是其中按样本矩阵挑出的代表。
 
 ## 使用
 

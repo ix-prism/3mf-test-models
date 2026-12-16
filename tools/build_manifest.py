@@ -1,4 +1,4 @@
-"""生成 manifest.json：扫描 real/、generated/、presets/ 与 derived/，计算 sha256 / 大小，合并分类与来源元数据。
+"""生成 manifest.json：扫描 real/、extended/、generated/、presets/ 与 derived/，计算 sha256 / 大小，合并分类与来源元数据。
 
 用法：python tools/build_manifest.py        # 新增 / 替换模型后重跑，再提交 manifest.json
 只用标准库；分类映射见 CATEGORIES，真实用例元数据取 catalog/real_cases.json。
@@ -23,7 +23,7 @@ CATEGORIES = {
     "M7": ("满盘工程（单盘 30+ 件）", "real/GC067.3mf"),
     "M8": ("STEP 源文件（B-rep 装配）", "generated/M8_assembly.step"),
     "M9": ("大 G-code（>100MB；xz 压缩入库，使用时解压）", "derived/M9_GC002_plate1.gcode.xz"),
-    "MB": ("第三方机型工程迁移（Bambu P3C → Snapmaker U1；26 盘 / 15 耗材 / 1011 万面）", "real/GC119.3mf"),
+    "MB": ("第三方机型工程迁移（Bambu P3C → Snapmaker U1；26 盘 / 15 耗材 / 1011 万面）", "extended/GC119.3mf"),
     "MB_P1S": ("旧 MB：Bambu P1S 工程迁移（对照）", "real/GC004.3mf"),
     "M1_gen": ("程序化小文件（对照）", "generated/M1_small.stl"),
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
@@ -71,30 +71,48 @@ GENERATED = {
 }
 
 
-def sha256(p: Path) -> str:
+def sha256_and_size(p: Path) -> tuple[str, int]:
+    """返回文件真实 (sha256, size_bytes)；若是未拉取的 Git LFS 指针文件，则直接读取指针内登记的 oid 与 size。"""
+    raw_size = p.stat().st_size
+    if raw_size < 1024:
+        head = p.read_bytes()
+        if head.startswith(b"version https://git-lfs"):
+            oid = ""
+            size = 0
+            for line in head.decode("utf-8", errors="replace").splitlines():
+                if line.startswith("oid sha256:"):
+                    oid = line.split(":", 1)[1].strip()
+                elif line.startswith("size "):
+                    size = int(line.split(None, 1)[1].strip())
+            if oid and size > 0:
+                return oid, size
     h = hashlib.sha256()
     with open(p, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
-    return h.hexdigest()
+    return h.hexdigest(), raw_size
 
 
 def main() -> int:
     catalog = {c["path"]: c for c in json.load(open(ROOT / "catalog" / "real_cases.json", encoding="utf-8"))["cases"]
                if c.get("path")}
     files = {}
-    for sub in ("real", "generated", "presets", "derived"):
-        for p in sorted((ROOT / sub).rglob("*")):
+    for sub in ("real", "extended", "generated", "presets", "derived"):
+        sub_dir = ROOT / sub
+        if not sub_dir.is_dir():
+            continue
+        for p in sorted(sub_dir.rglob("*")):
             if not p.is_file():
                 continue
             rel = p.relative_to(ROOT).as_posix()
-            size = p.stat().st_size
-            entry = {"path": rel, "sha256": sha256(p), "size_bytes": size, "lfs": size > LFS_THRESHOLD_MB * 1048576}
+            digest, size = sha256_and_size(p)
+            entry = {"path": rel, "sha256": digest, "size_bytes": size, "lfs": size > LFS_THRESHOLD_MB * 1048576}
             if rel in catalog:
                 c = catalog[rel]
                 if c["sha256"] != entry["sha256"]:
                     raise SystemExit(f"{rel}: sha256 与 catalog 登记不一致")
-                entry.update({"source": "real", "case_id": c["id"], "original_name": c["original_name"],
+                entry.update({"source": "real", "tier": "extended" if sub == "extended" else "baseline",
+                              "case_id": c["id"], "original_name": c["original_name"],
                               "triangles": c["triangles"], "objects": c["objects"], "plates": c["plates"],
                               "printer": c["printer"]})
             elif rel in GENERATED:
