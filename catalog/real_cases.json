@@ -1743,6 +1743,24 @@
       "license": "Standard Digital File License",
       "saved_by": "BambuStudio-02.09.02.62",
       "filament_slots": 7
+    },
+    {
+      "id": "CM001",
+      "alias": "混色鸡腿",
+      "category": "color_mix",
+      "original_name": "Coscia_pollo_U1_ColorMix.3mf",
+      "sha256": "433870b6aa2936891cab396ca80ab08324f20eea77df6d5225d8dff681ab618f",
+      "size_mb": 11.1,
+      "triangles": 699710,
+      "objects": 2,
+      "plates": 1,
+      "printer": "Snapmaker U1",
+      "project_3mf": true,
+      "color_mixing": true,
+      "filament_slots": 4,
+      "print_settings_id": "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)",
+      "included": true,
+      "path": "real/CM001.3mf"
     }
   ]
 }

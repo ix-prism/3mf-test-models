@@ -25,6 +25,7 @@ CATEGORIES = {
     "M9": ("大 G-code（>100MB；xz 压缩入库，使用时解压）", "derived/M9_GC002_plate1.gcode.xz"),
     "MB": ("第三方机型工程迁移（Bambu P3C → Snapmaker U1；26 盘 / 15 耗材 / 1011 万面）", "extended/GC119.3mf"),
     "MB_P1S": ("旧 MB：Bambu P1S 工程迁移（对照）", "real/GC004.3mf"),
+    "CM001": ("混色专项基准：混色鸡腿（Snapmaker U1 · 0.10mm Color Mixing · 70 万面）", "real/CM001.3mf"),
     "M1_gen": ("程序化小文件（对照）", "generated/M1_small.stl"),
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
     "M3_gen": ("程序化大文件 100 万面（对照）", "generated/M3_big.3mf"),

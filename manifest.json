@@ -56,6 +56,11 @@
    "path": "real/GC004.3mf",
    "sha256": "44a99f895a030c4b51e904648ee6de70e7c101a8d3af700414952d0df25d7996"
   },
+  "CM001": {
+   "description": "混色专项基准：混色鸡腿（Snapmaker U1 · 0.10mm Color Mixing · 70 万面）",
+   "path": "real/CM001.3mf",
+   "sha256": "433870b6aa2936891cab396ca80ab08324f20eea77df6d5225d8dff681ab618f"
+  },
   "M1_gen": {
    "description": "程序化小文件（对照）",
    "path": "generated/M1_small.stl",
@@ -108,6 +113,20 @@
   }
  },
  "files": [
+  {
+   "path": "real/CM001.3mf",
+   "sha256": "433870b6aa2936891cab396ca80ab08324f20eea77df6d5225d8dff681ab618f",
+   "size_bytes": 11607542,
+   "lfs": false,
+   "source": "real",
+   "tier": "baseline",
+   "case_id": "CM001",
+   "original_name": "Coscia_pollo_U1_ColorMix.3mf",
+   "triangles": 699710,
+   "objects": 2,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
   {
    "path": "real/GC001.3mf",
    "sha256": "bd22f3c07520067c71f323154b98ade2a3a30167b87ecb08fb6c01df7acab9aa",
