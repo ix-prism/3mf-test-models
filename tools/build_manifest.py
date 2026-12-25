@@ -17,7 +17,7 @@ CATEGORIES = {
     "M1": ("小文件（<5MB，<10 万面）", "real/GC042.3mf"),
     "M2": ("中等文件（5–50MB，10–50 万面）", "real/GC078.3mf"),
     "M3": ("大文件（>100MB 或 100–300 万面）", "real/GC051.3mf"),
-    "M4": ("超高面数（300 万–1000 万面）", "real/GC002.3mf"),
+    "M4": ("超高面数（300 万–1000 万面）", "large/LM001_GC002.3mf"),
     "M5": ("复杂几何（薄壁 / 大量悬垂 / 细小孤岛）", "real/GC072.3mf"),
     "M6": ("多盘工程（单个 3MF 多盘；主测第 1 盘，最重第 18 盘）", "real/GC071.3mf"),
     "M7": ("满盘工程（单盘 30+ 件）", "real/GC067.3mf"),
@@ -26,6 +26,9 @@ CATEGORIES = {
     "MB": ("第三方机型工程迁移（Bambu P3C → Snapmaker U1；26 盘 / 15 耗材 / 1011 万面）", "extended/GC119.3mf"),
     "MB_P1S": ("旧 MB：Bambu P1S 工程迁移（对照）", "real/GC004.3mf"),
     "CM001": ("混色专项基准：混色鸡腿（Snapmaker U1 · 0.10mm Color Mixing · 70 万面）", "real/CM001.3mf"),
+    "CM002": ("混色专项基准：CMYK 透光浮雕（Snapmaker U1 · 0.10mm Color Mixing · 167 万面 · 2 盘 / 5 槽）", "real/CM002.3mf"),
+    "CM003": ("混色专项基准：混色时钟（Snapmaker U1 · 0.10mm Color Mixing · 57 万面 · 10 槽）", "real/CM003.3mf"),
+    "CM004": ("混色专项基准：混色调色盘（Snapmaker U1 · 0.10mm Color Mixing · 2.8 万面 · 4 槽）", "real/CM004.3mf"),
     "M1_gen": ("程序化小文件（对照）", "generated/M1_small.stl"),
     "M2_gen": ("程序化中等文件（对照）", "generated/M2_medium.stl"),
     "M3_gen": ("程序化大文件 100 万面（对照）", "generated/M3_big.3mf"),
@@ -64,7 +67,7 @@ GENERATED = {
         "profiles_version": "02.03.09.00"},
     "derived/M9_GC002_plate1.gcode.xz": {
         "generator": "orca-performance-test scripts/gen_m9_gcode.py（命令行 --slice 1，工程自带预设）",
-        "source_case": "GC002（M4），第 1 盘",
+        "source_case": "LM001_GC002（M4，原 GC002），第 1 盘",
         "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
         "compression": "xz preset 9",
         "unpacked_sha256": "2b4e5c87378be88752af352525dd4e799341b386435e48942a6805466a4bb725",
@@ -98,7 +101,7 @@ def main() -> int:
     catalog = {c["path"]: c for c in json.load(open(ROOT / "catalog" / "real_cases.json", encoding="utf-8"))["cases"]
                if c.get("path")}
     files = {}
-    for sub in ("real", "extended", "generated", "presets", "derived"):
+    for sub in ("real", "large", "extended", "generated", "presets", "derived"):
         sub_dir = ROOT / sub
         if not sub_dir.is_dir():
             continue
@@ -112,10 +115,13 @@ def main() -> int:
                 c = catalog[rel]
                 if c["sha256"] != entry["sha256"]:
                     raise SystemExit(f"{rel}: sha256 与 catalog 登记不一致")
-                entry.update({"source": "real", "tier": "extended" if sub == "extended" else "baseline",
+                tier = "large" if sub == "large" else ("extended" if sub == "extended" else "baseline")
+                entry.update({"source": "real", "tier": tier,
                               "case_id": c["id"], "original_name": c["original_name"],
                               "triangles": c["triangles"], "objects": c["objects"], "plates": c["plates"],
                               "printer": c["printer"]})
+                if c.get("legacy_id"):
+                    entry["legacy_id"] = c["legacy_id"]
             elif rel in GENERATED:
                 entry.update({"source": "generated", **GENERATED[rel]})
             else:

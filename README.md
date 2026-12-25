@@ -5,7 +5,8 @@ Snapmaker Orca 性能测试用模型库（私有）。被 [orca-performance-test
 ## 目录
 
 ```
-real/          100 个核心基线真实 3MF 工程（GC001–GC100，U1 / 常规对照集）；样本矩阵的代表见下表
+real/          99 个常规基线真实 3MF 工程（CM001–CM004 混色专项 + 95 例 <50MB 的 GC 模型，U1 / 常规对照集）；样本矩阵的代表见下表
+large/         5 个超 50MB 大模型测试集（LM001_GC002.3mf–LM005_GC024.3mf，原 real/ 下走 Git LFS 的 5 个超大工程，保留原 GC 编号后缀）
 extended/      26 个扩展多色/新机型迁移 3MF 工程（GC101–GC126，Bambu P3C / H3C / P2S / P1S，多为 6–45 槽，超出 U1 4 槽能力）
 generated/     程序化生成的样本（可复现：同一生成器重跑 sha256 一致），含 M8 STEP
 presets/       统一工艺 preset（inherits 展开后的完整配置，方案 4.2 防参数漂移；随被测版本重新冻结）
@@ -22,7 +23,7 @@ tools/         build_manifest.py（重建 manifest）· verify.py（校验）
 | M1 小文件 | `real/GC042.3mf` | 1.5MB，9.6 万面，Snapmaker U1 |
 | M2 中等 | `real/GC078.3mf` | 5.3MB，31.5 万面，8 件，U1 |
 | M3 大文件 | `real/GC051.3mf` | 35.5MB，244 万面，U1 |
-| M4 超高面数 | `real/GC002.3mf` | 119MB，807 万面，单盘 70 件，U1（**Git LFS**；全集中另有 GC007 / GC009 / GC012 / GC024 也走 LFS） |
+| M4 超高面数 | `large/LM001_GC002.3mf` | 119MB，807 万面，单盘 70 件，U1（**Git LFS**；大模型测试集 `large/` 中另有 LM002_GC007 / LM003_GC009 / LM004_GC012 / LM005_GC024 也走 LFS） |
 | M5 复杂几何 | `real/GC072.3mf` | 新天鹅堡：薄壁尖塔、大量悬垂与拱桥、细小孤岛，7.4MB，60.7 万面，单盘多色，U1（按「每面刀路段数」从 100 例中筛出） |
 | M6 多盘 | `real/GC071.3mf` | 14MB，19 盘 / 367 件，U1；主测第 1 盘（24 件），最重第 18 盘（28 件 / 约 65 万面） |
 | M7 满盘 | `real/GC067.3mf` | 16MB，单盘 34 件，U1 |

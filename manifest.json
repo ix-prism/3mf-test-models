@@ -18,7 +18,7 @@
   },
   "M4": {
    "description": "超高面数（300 万–1000 万面）",
-   "path": "real/GC002.3mf",
+   "path": "large/LM001_GC002.3mf",
    "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756"
   },
   "M5": {
@@ -60,6 +60,21 @@
    "description": "混色专项基准：混色鸡腿（Snapmaker U1 · 0.10mm Color Mixing · 70 万面）",
    "path": "real/CM001.3mf",
    "sha256": "433870b6aa2936891cab396ca80ab08324f20eea77df6d5225d8dff681ab618f"
+  },
+  "CM002": {
+   "description": "混色专项基准：CMYK 透光浮雕（Snapmaker U1 · 0.10mm Color Mixing · 167 万面 · 2 盘 / 5 槽）",
+   "path": "real/CM002.3mf",
+   "sha256": "6e6acd23ab5215325a6a7a6bccfefde922e34d73d9543ad080241abd6e2dc11e"
+  },
+  "CM003": {
+   "description": "混色专项基准：混色时钟（Snapmaker U1 · 0.10mm Color Mixing · 57 万面 · 10 槽）",
+   "path": "real/CM003.3mf",
+   "sha256": "647781db10ea7e18d320d0161f67a1d817b8ccd1e4b01a6bb633a63a21b7fc2d"
+  },
+  "CM004": {
+   "description": "混色专项基准：混色调色盘（Snapmaker U1 · 0.10mm Color Mixing · 2.8 万面 · 4 槽）",
+   "path": "real/CM004.3mf",
+   "sha256": "57b7b2a82118d48bf67828aed6673b094a61c00d3975c6daccb873f2865654cf"
   },
   "M1_gen": {
    "description": "程序化小文件（对照）",
@@ -128,6 +143,48 @@
    "printer": "Snapmaker U1"
   },
   {
+   "path": "real/CM002.3mf",
+   "sha256": "6e6acd23ab5215325a6a7a6bccfefde922e34d73d9543ad080241abd6e2dc11e",
+   "size_bytes": 15803904,
+   "lfs": false,
+   "source": "real",
+   "tier": "baseline",
+   "case_id": "CM002",
+   "original_name": "CMYK透光浮雕.3mf",
+   "triangles": 1674532,
+   "objects": 8,
+   "plates": 2,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/CM003.3mf",
+   "sha256": "647781db10ea7e18d320d0161f67a1d817b8ccd1e4b01a6bb633a63a21b7fc2d",
+   "size_bytes": 11361916,
+   "lfs": false,
+   "source": "real",
+   "tier": "baseline",
+   "case_id": "CM003",
+   "original_name": "混色时钟_U1.3mf",
+   "triangles": 570948,
+   "objects": 10,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
+   "path": "real/CM004.3mf",
+   "sha256": "57b7b2a82118d48bf67828aed6673b094a61c00d3975c6daccb873f2865654cf",
+   "size_bytes": 1483251,
+   "lfs": false,
+   "source": "real",
+   "tier": "baseline",
+   "case_id": "CM004",
+   "original_name": "混色调色盘Color_Mixing_H3C_Bambu_Palette_0,08mm_U1.3mf",
+   "triangles": 28334,
+   "objects": 2,
+   "plates": 1,
+   "printer": "Snapmaker U1"
+  },
+  {
    "path": "real/GC001.3mf",
    "sha256": "bd22f3c07520067c71f323154b98ade2a3a30167b87ecb08fb6c01df7acab9aa",
    "size_bytes": 8534478,
@@ -139,20 +196,6 @@
    "triangles": 675766,
    "objects": 4,
    "plates": 2,
-   "printer": "Snapmaker U1"
-  },
-  {
-   "path": "real/GC002.3mf",
-   "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756",
-   "size_bytes": 124501266,
-   "lfs": true,
-   "source": "real",
-   "tier": "baseline",
-   "case_id": "GC002",
-   "original_name": "06：小鸡（正黄+宁美棕色+白+星空蓝）.3mf",
-   "triangles": 8074780,
-   "objects": 70,
-   "plates": 1,
    "printer": "Snapmaker U1"
   },
   {
@@ -212,20 +255,6 @@
    "printer": "Bambu Lab X2D"
   },
   {
-   "path": "real/GC007.3mf",
-   "sha256": "67ed33c0ec86951ce22cc9829553f65ac17c060074a369115a86ea54a2ef3322",
-   "size_bytes": 322900204,
-   "lfs": true,
-   "source": "real",
-   "tier": "baseline",
-   "case_id": "GC007",
-   "original_name": "24-12：翼龙（精亮紫色+宁美燕麦色+黒色+白色-2.3mf",
-   "triangles": 18561000,
-   "objects": 60,
-   "plates": 3,
-   "printer": "Snapmaker U1"
-  },
-  {
    "path": "real/GC008.3mf",
    "sha256": "f779721afced3c9240a8f627d719e71df69d2880ed04fe9880d1edc060093ce2",
    "size_bytes": 11189923,
@@ -237,20 +266,6 @@
    "triangles": 618700,
    "objects": 31,
    "plates": 3,
-   "printer": "Snapmaker U1"
-  },
-  {
-   "path": "real/GC009.3mf",
-   "sha256": "b967437e262b16be00ade1a8420d9dc87008a236a62c7da85b7bb0ef0b94d754",
-   "size_bytes": 254891272,
-   "lfs": true,
-   "source": "real",
-   "tier": "baseline",
-   "case_id": "GC009",
-   "original_name": "24-1：树懒（咖啡+宁美棕+白+黒）.3mf",
-   "triangles": 17909064,
-   "objects": 72,
-   "plates": 2,
    "printer": "Snapmaker U1"
   },
   {
@@ -280,20 +295,6 @@
    "objects": 2,
    "plates": 1,
    "printer": "Bambu Lab P2S"
-  },
-  {
-   "path": "real/GC012.3mf",
-   "sha256": "6bdb6c0cf9a51c6cce7abe1f8eeb672276c92fb03d3fc2f1b8c2eb37a4ddb5e3",
-   "size_bytes": 479578814,
-   "lfs": true,
-   "source": "real",
-   "tier": "baseline",
-   "case_id": "GC012",
-   "original_name": "8：卡皮巴拉（咖啡+燕麦+黒+白）.3mf",
-   "triangles": 24986744,
-   "objects": 124,
-   "plates": 1,
-   "printer": "Snapmaker U1"
   },
   {
    "path": "real/GC013.3mf",
@@ -448,20 +449,6 @@
    "objects": 2,
    "plates": 1,
    "printer": "Bambu Lab A1 mini"
-  },
-  {
-   "path": "real/GC024.3mf",
-   "sha256": "51d5dcb2b4d61395b9008ea397f1c12bb7a76845bf26b064d5bb4c4f2c559560",
-   "size_bytes": 67909816,
-   "lfs": true,
-   "source": "real",
-   "tier": "baseline",
-   "case_id": "GC024",
-   "original_name": "Gingerbread House 4 colors.3mf",
-   "triangles": 5395528,
-   "objects": 14,
-   "plates": 4,
-   "printer": "Snapmaker U1"
   },
   {
    "path": "real/GC025.3mf",
@@ -1528,6 +1515,81 @@
    "printer": "Snapmaker U1"
   },
   {
+   "path": "large/LM001_GC002.3mf",
+   "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756",
+   "size_bytes": 124501266,
+   "lfs": true,
+   "source": "real",
+   "tier": "large",
+   "case_id": "LM001",
+   "original_name": "06：小鸡（正黄+宁美棕色+白+星空蓝）.3mf",
+   "triangles": 8074780,
+   "objects": 70,
+   "plates": 1,
+   "printer": "Snapmaker U1",
+   "legacy_id": "GC002"
+  },
+  {
+   "path": "large/LM002_GC007.3mf",
+   "sha256": "67ed33c0ec86951ce22cc9829553f65ac17c060074a369115a86ea54a2ef3322",
+   "size_bytes": 322900204,
+   "lfs": true,
+   "source": "real",
+   "tier": "large",
+   "case_id": "LM002",
+   "original_name": "24-12：翼龙（精亮紫色+宁美燕麦色+黒色+白色-2.3mf",
+   "triangles": 18561000,
+   "objects": 60,
+   "plates": 3,
+   "printer": "Snapmaker U1",
+   "legacy_id": "GC007"
+  },
+  {
+   "path": "large/LM003_GC009.3mf",
+   "sha256": "b967437e262b16be00ade1a8420d9dc87008a236a62c7da85b7bb0ef0b94d754",
+   "size_bytes": 254891272,
+   "lfs": true,
+   "source": "real",
+   "tier": "large",
+   "case_id": "LM003",
+   "original_name": "24-1：树懒（咖啡+宁美棕+白+黒）.3mf",
+   "triangles": 17909064,
+   "objects": 72,
+   "plates": 2,
+   "printer": "Snapmaker U1",
+   "legacy_id": "GC009"
+  },
+  {
+   "path": "large/LM004_GC012.3mf",
+   "sha256": "6bdb6c0cf9a51c6cce7abe1f8eeb672276c92fb03d3fc2f1b8c2eb37a4ddb5e3",
+   "size_bytes": 479578814,
+   "lfs": true,
+   "source": "real",
+   "tier": "large",
+   "case_id": "LM004",
+   "original_name": "8：卡皮巴拉（咖啡+燕麦+黒+白）.3mf",
+   "triangles": 24986744,
+   "objects": 124,
+   "plates": 1,
+   "printer": "Snapmaker U1",
+   "legacy_id": "GC012"
+  },
+  {
+   "path": "large/LM005_GC024.3mf",
+   "sha256": "51d5dcb2b4d61395b9008ea397f1c12bb7a76845bf26b064d5bb4c4f2c559560",
+   "size_bytes": 67909816,
+   "lfs": true,
+   "source": "real",
+   "tier": "large",
+   "case_id": "LM005",
+   "original_name": "Gingerbread House 4 colors.3mf",
+   "triangles": 5395528,
+   "objects": 14,
+   "plates": 4,
+   "printer": "Snapmaker U1",
+   "legacy_id": "GC024"
+  },
+  {
    "path": "extended/GC101.3mf",
    "sha256": "3f2ad9ff5b38b8eb38570e5296b0aa0a872b7b9b2920769a8195a39ae8058606",
    "size_bytes": 36884897,
@@ -2006,7 +2068,7 @@
    "lfs": false,
    "source": "generated",
    "generator": "orca-performance-test scripts/gen_m9_gcode.py（命令行 --slice 1，工程自带预设）",
-   "source_case": "GC002（M4），第 1 盘",
+   "source_case": "LM001_GC002（M4，原 GC002），第 1 盘",
    "source_build": "Snapmaker Orca v2.4.2 release（snapmaker-orca.exe sha256 011109a220f16ba6…）",
    "compression": "xz preset 9",
    "unpacked_sha256": "2b4e5c87378be88752af352525dd4e799341b386435e48942a6805466a4bb725",

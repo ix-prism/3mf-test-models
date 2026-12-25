@@ -16,7 +16,7 @@
       "path": "real/GC001.3mf"
     },
     {
-      "id": "GC002",
+      "id": "LM001",
       "original_name": "06：小鸡（正黄+宁美棕色+白+星空蓝）.3mf",
       "sha256": "460d80d9a4e10cabfee73df6356c8eeaa51d2adfe8c8d20a984c7d48f3c2b756",
       "size_mb": 118.7,
@@ -26,7 +26,9 @@
       "printer": "Snapmaker U1",
       "project_3mf": true,
       "included": true,
-      "path": "real/GC002.3mf"
+      "path": "large/LM001_GC002.3mf",
+      "legacy_id": "GC002",
+      "tier": "large"
     },
     {
       "id": "GC003",
@@ -81,7 +83,7 @@
       "path": "real/GC006.3mf"
     },
     {
-      "id": "GC007",
+      "id": "LM002",
       "original_name": "24-12：翼龙（精亮紫色+宁美燕麦色+黒色+白色-2.3mf",
       "sha256": "67ed33c0ec86951ce22cc9829553f65ac17c060074a369115a86ea54a2ef3322",
       "size_mb": 307.9,
@@ -91,7 +93,9 @@
       "printer": "Snapmaker U1",
       "project_3mf": true,
       "included": true,
-      "path": "real/GC007.3mf"
+      "path": "large/LM002_GC007.3mf",
+      "legacy_id": "GC007",
+      "tier": "large"
     },
     {
       "id": "GC008",
@@ -107,7 +111,7 @@
       "path": "real/GC008.3mf"
     },
     {
-      "id": "GC009",
+      "id": "LM003",
       "original_name": "24-1：树懒（咖啡+宁美棕+白+黒）.3mf",
       "sha256": "b967437e262b16be00ade1a8420d9dc87008a236a62c7da85b7bb0ef0b94d754",
       "size_mb": 243.1,
@@ -117,7 +121,9 @@
       "printer": "Snapmaker U1",
       "project_3mf": true,
       "included": true,
-      "path": "real/GC009.3mf"
+      "path": "large/LM003_GC009.3mf",
+      "legacy_id": "GC009",
+      "tier": "large"
     },
     {
       "id": "GC010",
@@ -146,7 +152,7 @@
       "path": "real/GC011.3mf"
     },
     {
-      "id": "GC012",
+      "id": "LM004",
       "original_name": "8：卡皮巴拉（咖啡+燕麦+黒+白）.3mf",
       "sha256": "6bdb6c0cf9a51c6cce7abe1f8eeb672276c92fb03d3fc2f1b8c2eb37a4ddb5e3",
       "size_mb": 457.4,
@@ -156,7 +162,9 @@
       "printer": "Snapmaker U1",
       "project_3mf": true,
       "included": true,
-      "path": "real/GC012.3mf"
+      "path": "large/LM004_GC012.3mf",
+      "legacy_id": "GC012",
+      "tier": "large"
     },
     {
       "id": "GC013",
@@ -302,7 +310,7 @@
       "path": "real/GC023.3mf"
     },
     {
-      "id": "GC024",
+      "id": "LM005",
       "original_name": "Gingerbread House 4 colors.3mf",
       "sha256": "51d5dcb2b4d61395b9008ea397f1c12bb7a76845bf26b064d5bb4c4f2c559560",
       "size_mb": 64.8,
@@ -312,7 +320,9 @@
       "printer": "Snapmaker U1",
       "project_3mf": true,
       "included": true,
-      "path": "real/GC024.3mf"
+      "path": "large/LM005_GC024.3mf",
+      "legacy_id": "GC024",
+      "tier": "large"
     },
     {
       "id": "GC025",
@@ -1761,6 +1771,60 @@
       "print_settings_id": "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)",
       "included": true,
       "path": "real/CM001.3mf"
+    },
+    {
+      "id": "CM002",
+      "alias": "CMYK透光浮雕",
+      "category": "color_mix",
+      "original_name": "CMYK透光浮雕.3mf",
+      "sha256": "6e6acd23ab5215325a6a7a6bccfefde922e34d73d9543ad080241abd6e2dc11e",
+      "size_mb": 15.1,
+      "triangles": 1674532,
+      "objects": 8,
+      "plates": 2,
+      "printer": "Snapmaker U1",
+      "project_3mf": true,
+      "color_mixing": true,
+      "filament_slots": 5,
+      "print_settings_id": "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)",
+      "included": true,
+      "path": "real/CM002.3mf"
+    },
+    {
+      "id": "CM003",
+      "alias": "混色时钟",
+      "category": "color_mix",
+      "original_name": "混色时钟_U1.3mf",
+      "sha256": "647781db10ea7e18d320d0161f67a1d817b8ccd1e4b01a6bb633a63a21b7fc2d",
+      "size_mb": 10.8,
+      "triangles": 570948,
+      "objects": 10,
+      "plates": 1,
+      "printer": "Snapmaker U1",
+      "project_3mf": true,
+      "color_mixing": true,
+      "filament_slots": 10,
+      "print_settings_id": "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)",
+      "included": true,
+      "path": "real/CM003.3mf"
+    },
+    {
+      "id": "CM004",
+      "alias": "混色调色盘",
+      "category": "color_mix",
+      "original_name": "混色调色盘Color_Mixing_H3C_Bambu_Palette_0,08mm_U1.3mf",
+      "sha256": "57b7b2a82118d48bf67828aed6673b094a61c00d3975c6daccb873f2865654cf",
+      "size_mb": 1.4,
+      "triangles": 28334,
+      "objects": 2,
+      "plates": 1,
+      "printer": "Snapmaker U1",
+      "project_3mf": true,
+      "color_mixing": true,
+      "filament_slots": 4,
+      "print_settings_id": "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)",
+      "included": true,
+      "path": "real/CM004.3mf"
     }
   ]
 }

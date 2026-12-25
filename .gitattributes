@@ -7,11 +7,12 @@
 *.gcode -text
 *.xz   -text
 # 单文件 >50MB 走 Git LFS（按路径登记）
-real/GC002.3mf filter=lfs diff=lfs merge=lfs -text
-real/GC007.3mf filter=lfs diff=lfs merge=lfs -text
-real/GC009.3mf filter=lfs diff=lfs merge=lfs -text
-real/GC012.3mf filter=lfs diff=lfs merge=lfs -text
-real/GC024.3mf filter=lfs diff=lfs merge=lfs -text
+# 已移出 real/ 单独归类为大模型测试集 large/
+large/LM001_GC002.3mf filter=lfs diff=lfs merge=lfs -text
+large/LM002_GC007.3mf filter=lfs diff=lfs merge=lfs -text
+large/LM003_GC009.3mf filter=lfs diff=lfs merge=lfs -text
+large/LM004_GC012.3mf filter=lfs diff=lfs merge=lfs -text
+large/LM005_GC024.3mf filter=lfs diff=lfs merge=lfs -text
 extended/GC111.3mf filter=lfs diff=lfs merge=lfs -text
 extended/GC112.3mf filter=lfs diff=lfs merge=lfs -text
 extended/GC114.3mf filter=lfs diff=lfs merge=lfs -text

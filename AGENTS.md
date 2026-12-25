@@ -12,7 +12,8 @@
 3mf-test-models/
 ├── AGENTS.md                   # 本文件：Agent 使用与入库红线
 ├── README.md                   # 完整样本矩阵（M1–M9 / MB / P_* / GC001–GC126）
-├── real/                       # 100 个核心基线真实 3MF（GC001–GC100；>50MB 走 Git LFS）
+├── real/                       # 99 个常规基线真实 3MF（CM001–CM004 混色专项 + 95 例 <50MB 的 GC 模型）
+├── large/                      # 5 个超 50MB 大模型测试集（LM001_GC002.3mf–LM005_GC024.3mf，走 Git LFS）
 ├── extended/                   # 26 个扩展模型 3MF（GC101–GC126，P3C/H3C 多色迁移集，多为 6–45 槽超 U1 能力；>50MB 走 Git LFS）
 ├── generated/                  # 确定性程序化几何样本（含 M8_assembly.step、primitives/*_27mm.stl）
 ├── derived/                    # 冻结派生大产物（如 M9_GC002_plate1.gcode.xz，使用时解压至外部缓存并验 SHA-256）
